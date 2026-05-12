@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    background: #111827;
+    color: white;
+    font-family: Arial;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+.chat-box {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 10px;
+    height: 300px;
+    overflow-y: auto;
+}
+
+.user-message {
+    background: #2563eb;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: right;
+}
+
+.ai-message {
+    background: #374151;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.mic-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background: crimson;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.correction-box {
+    background: #1f2937;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.history {
+    background: #1f2937;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.speaking-animation {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.circle {
+    width: 60px;
+    height: 60px;
+    background: cyan;
+    border-radius: 50%;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
